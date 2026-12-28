@@ -54,4 +54,4 @@ For each test, I write down the alert I expect **before** running it.
 
 ## About me
 
-I have been a sound engineer for thirteen years and I am moving into cybersecurity. My first step was [home-net-telemetry](https://github.com/YOUR_USERNAME/home-net-telemetry), a small project to see which services my own devices talk to. It is on pause while I learn Python.
+I have been a sound engineer for thirteen years and I am moving into cybersecurity. My first step was [home-net-telemetry]([https://github.com/YOUR_USERNAME/home-net-telemetry](https://github.com/SMoSudo/home-net-telemetry)), a small project to see which services my own devices talk to. Ongoing
